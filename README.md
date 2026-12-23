@@ -36,6 +36,54 @@ SHA-1 is also supported for educational comparison.
 - Display a change detection report.
 - Include automated tests using pytest.
 
+
+## Week 3 – Continuous Monitoring and Logging
+
+### Features implemented
+
+- Continuous file system monitoring.
+- Real-time detection of added, modified and deleted files.
+- SHA-256 file integrity verification.
+- Configurable ignore patterns using JSON.
+- Logging system with timestamps.
+- Error handling for inaccessible files.
+- Colored terminal alerts.
+- Graceful shutdown using Ctrl+C.
+
+### Configuration
+
+FileWatch uses a `config.json` file to define ignored files and directories.
+
+Example:
+
+{
+    "ignore": [
+        "*.tmp",
+        "*.log",
+        ".git",
+        "__pycache__"
+    ]
+}
+
+### Usage
+
+Create a baseline:
+
+```bash
+python filewatch.py baseline
+```
+
+Check file changes:
+
+```bash
+python filewatch.py check
+```
+
+Start continuous monitoring:
+
+```bash
+python filewatch.py watch
+```
 ## Technologies Used
 
 - **Python 3** – Main programming language.
