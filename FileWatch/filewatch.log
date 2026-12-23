@@ -1,0 +1,168 @@
+2026-12-16 13:41:09,239 - INFO - FileWatch started
+2026-12-16 13:41:09,250 - INFO - Baseline saved successfully
+2026-12-16 13:41:31,352 - INFO - FileWatch started
+2026-12-16 13:41:31,355 - INFO - Continuous monitoring started
+2026-12-16 13:41:31,364 - INFO - No changes detected
+2026-12-16 13:41:36,370 - INFO - No changes detected
+2026-12-16 13:41:41,380 - INFO - No changes detected
+2026-12-16 13:41:46,391 - INFO - No changes detected
+2026-12-16 13:41:51,400 - INFO - No changes detected
+2026-12-16 13:41:56,414 - INFO - No changes detected
+2026-12-16 13:42:01,424 - INFO - No changes detected
+2026-12-16 13:42:06,432 - INFO - No changes detected
+2026-12-16 13:42:11,441 - INFO - No changes detected
+2026-12-16 13:42:16,450 - INFO - No changes detected
+2026-12-16 13:42:21,456 - INFO - No changes detected
+2026-12-16 13:42:26,463 - INFO - No changes detected
+2026-12-16 13:42:31,473 - INFO - No changes detected
+2026-12-16 13:42:36,478 - WARNING - File modified: file8.txt
+2026-12-16 13:42:41,522 - WARNING - File modified: file8.txt
+2026-12-16 13:42:46,547 - WARNING - File modified: file8.txt
+2026-12-16 13:42:51,555 - WARNING - File modified: file8.txt
+2026-12-16 13:42:56,564 - WARNING - File modified: file8.txt
+2026-12-16 13:43:01,569 - WARNING - File modified: file8.txt
+2026-12-16 13:43:06,575 - WARNING - File modified: file8.txt
+2026-12-16 13:43:11,583 - WARNING - File modified: file8.txt
+2026-12-16 13:43:16,588 - WARNING - File modified: file8.txt
+2026-12-16 13:43:21,592 - WARNING - File modified: file8.txt
+2026-12-16 13:43:26,595 - WARNING - File modified: file8.txt
+2026-12-16 13:43:31,606 - WARNING - File modified: file8.txt
+2026-12-16 13:43:36,616 - WARNING - File modified: file8.txt
+2026-12-16 13:43:41,627 - WARNING - File modified: file8.txt
+2026-12-16 13:43:46,634 - WARNING - File modified: file8.txt
+2026-12-16 13:43:51,646 - WARNING - File modified: file8.txt
+2026-12-16 13:43:56,657 - WARNING - File modified: file8.txt
+2026-12-16 13:44:01,664 - WARNING - File modified: file8.txt
+2026-12-16 13:44:06,681 - WARNING - File modified: file8.txt
+2026-12-16 13:44:11,687 - WARNING - File modified: file8.txt
+2026-12-16 13:44:16,701 - WARNING - File modified: file8.txt
+2026-12-16 13:44:21,709 - WARNING - File modified: file8.txt
+2026-12-16 13:44:26,724 - WARNING - File modified: file8.txt
+2026-12-16 13:44:31,738 - WARNING - File modified: file8.txt
+2026-12-16 13:44:36,746 - WARNING - File modified: file8.txt
+2026-12-16 13:44:41,756 - WARNING - File modified: file8.txt
+2026-12-16 13:44:46,769 - WARNING - File modified: file8.txt
+2026-12-16 13:44:51,775 - WARNING - File modified: file8.txt
+2026-12-16 13:44:56,785 - WARNING - File modified: file8.txt
+2026-12-16 13:45:01,797 - WARNING - File modified: file8.txt
+2026-12-16 13:45:06,803 - WARNING - File modified: file8.txt
+2026-12-16 13:45:11,815 - WARNING - File modified: file8.txt
+2026-12-16 13:45:16,826 - WARNING - File modified: file8.txt
+2026-12-16 13:45:21,835 - WARNING - File modified: file8.txt
+2026-12-16 13:45:26,843 - WARNING - File modified: file8.txt
+2026-12-16 13:45:31,854 - WARNING - File modified: file8.txt
+2026-12-16 13:45:36,868 - WARNING - File modified: file8.txt
+2026-12-16 13:45:41,881 - WARNING - File modified: file8.txt
+2026-12-16 13:45:46,895 - WARNING - File modified: file8.txt
+2026-12-16 13:45:51,903 - WARNING - File modified: file8.txt
+2026-12-16 13:45:56,909 - WARNING - File modified: file8.txt
+2026-12-16 13:46:19,565 - INFO - FileWatch started
+2026-12-16 13:46:19,567 - INFO - Continuous monitoring started
+2026-12-16 13:46:19,571 - WARNING - File modified: file8.txt
+2026-12-16 13:46:29,585 - WARNING - File modified: file8.txt
+2026-12-23 12:15:53,267 - INFO - FileWatch started
+2026-12-23 12:15:53,268 - ERROR - Error loading configuration: Expecting value: line 1 column 1 (char 0)
+2026-12-23 12:15:53,276 - INFO - Baseline saved successfully
+2026-12-23 12:20:45,287 - INFO - FileWatch started
+2026-12-23 12:20:45,287 - ERROR - Error loading configuration: Expecting value: line 1 column 1 (char 0)
+2026-12-23 12:20:45,292 - INFO - Baseline saved successfully
+2026-12-23 12:22:40,482 - INFO - FileWatch started
+2026-12-23 12:22:40,482 - INFO - Continuous monitoring started
+2026-12-23 12:22:40,483 - ERROR - Configuration error: Unexpected UTF-8 BOM (decode using utf-8-sig): line 1 column 1 (char 0)
+2026-12-23 12:22:45,486 - ERROR - Configuration error: Unexpected UTF-8 BOM (decode using utf-8-sig): line 1 column 1 (char 0)
+2026-12-23 12:22:50,494 - ERROR - Configuration error: Unexpected UTF-8 BOM (decode using utf-8-sig): line 1 column 1 (char 0)
+2026-12-23 12:22:55,503 - ERROR - Configuration error: Unexpected UTF-8 BOM (decode using utf-8-sig): line 1 column 1 (char 0)
+2026-12-23 12:23:00,518 - ERROR - Configuration error: Unexpected UTF-8 BOM (decode using utf-8-sig): line 1 column 1 (char 0)
+2026-12-23 12:23:00,528 - WARNING - File modified: file7.txt
+2026-12-23 12:23:05,530 - ERROR - Configuration error: Unexpected UTF-8 BOM (decode using utf-8-sig): line 1 column 1 (char 0)
+2026-12-23 12:23:10,541 - ERROR - Configuration error: Unexpected UTF-8 BOM (decode using utf-8-sig): line 1 column 1 (char 0)
+2026-12-23 12:23:15,546 - ERROR - Configuration error: Unexpected UTF-8 BOM (decode using utf-8-sig): line 1 column 1 (char 0)
+2026-12-23 12:23:15,554 - WARNING - File modified: temporary.tmp
+2026-12-23 12:23:20,557 - ERROR - Configuration error: Unexpected UTF-8 BOM (decode using utf-8-sig): line 1 column 1 (char 0)
+2026-12-23 12:23:25,568 - ERROR - Configuration error: Unexpected UTF-8 BOM (decode using utf-8-sig): line 1 column 1 (char 0)
+2026-12-23 12:23:30,574 - ERROR - Configuration error: Unexpected UTF-8 BOM (decode using utf-8-sig): line 1 column 1 (char 0)
+2026-12-23 12:23:30,579 - WARNING - File modified: file6.txt
+2026-12-23 12:23:35,580 - ERROR - Configuration error: Unexpected UTF-8 BOM (decode using utf-8-sig): line 1 column 1 (char 0)
+2026-12-23 12:23:36,710 - INFO - Continuous monitoring stopped
+2026-12-23 12:25:43,213 - INFO - FileWatch started
+2026-12-23 12:25:43,214 - INFO - Continuous monitoring started
+2026-12-23 12:25:43,214 - ERROR - Configuration error: Unexpected UTF-8 BOM (decode using utf-8-sig): line 1 column 1 (char 0)
+2026-12-23 12:25:43,216 - WARNING - File modified: file6.txt
+2026-12-23 12:25:43,216 - WARNING - File modified: file7.txt
+2026-12-23 12:25:43,216 - WARNING - File modified: temporary.tmp
+2026-12-23 12:25:47,241 - INFO - Continuous monitoring stopped
+2026-12-23 12:25:58,558 - INFO - FileWatch started
+2026-12-23 12:25:58,559 - ERROR - Configuration error: Unexpected UTF-8 BOM (decode using utf-8-sig): line 1 column 1 (char 0)
+2026-12-23 12:25:58,564 - INFO - Baseline saved successfully
+2026-12-23 12:26:18,476 - INFO - FileWatch started
+2026-12-23 12:26:18,476 - INFO - Continuous monitoring started
+2026-12-23 12:26:18,477 - ERROR - Configuration error: Unexpected UTF-8 BOM (decode using utf-8-sig): line 1 column 1 (char 0)
+2026-12-23 12:26:23,482 - ERROR - Configuration error: Unexpected UTF-8 BOM (decode using utf-8-sig): line 1 column 1 (char 0)
+2026-12-23 12:26:28,490 - ERROR - Configuration error: Unexpected UTF-8 BOM (decode using utf-8-sig): line 1 column 1 (char 0)
+2026-12-23 12:26:33,496 - ERROR - Configuration error: Unexpected UTF-8 BOM (decode using utf-8-sig): line 1 column 1 (char 0)
+2026-12-23 12:26:38,501 - ERROR - Configuration error: Unexpected UTF-8 BOM (decode using utf-8-sig): line 1 column 1 (char 0)
+2026-12-23 12:26:38,514 - WARNING - File deleted: temporary.tmp
+2026-12-23 12:26:43,517 - ERROR - Configuration error: Unexpected UTF-8 BOM (decode using utf-8-sig): line 1 column 1 (char 0)
+2026-12-23 12:26:47,144 - INFO - Continuous monitoring stopped
+2026-12-23 12:27:49,037 - INFO - FileWatch started
+2026-12-23 12:27:49,037 - ERROR - Configuration error: Unexpected UTF-8 BOM (decode using utf-8-sig): line 1 column 1 (char 0)
+2026-12-23 12:27:49,042 - INFO - Baseline saved successfully
+2026-12-23 12:29:28,088 - INFO - FileWatch started
+2026-12-23 12:29:28,088 - ERROR - Configuration error: Unexpected UTF-8 BOM (decode using utf-8-sig): line 1 column 1 (char 0)
+2026-12-23 12:29:28,093 - INFO - Baseline saved successfully
+2026-12-23 12:34:32,987 - INFO - FileWatch started
+2026-12-23 12:34:32,988 - ERROR - Configuration error: Unexpected UTF-8 BOM (decode using utf-8-sig): line 1 column 1 (char 0)
+2026-12-23 12:34:32,992 - INFO - Baseline saved successfully
+2026-12-23 12:38:02,745 - INFO - FileWatch started
+2026-12-23 12:38:02,746 - ERROR - Configuration error: Unexpected UTF-8 BOM (decode using utf-8-sig): line 1 column 1 (char 0)
+2026-12-23 12:38:02,751 - INFO - Baseline saved successfully
+2026-12-23 12:41:55,895 - INFO - FileWatch started
+2026-12-23 12:41:55,896 - ERROR - Configuration error: Unexpected UTF-8 BOM (decode using utf-8-sig): line 1 column 1 (char 0)
+2026-12-23 12:41:55,901 - INFO - Baseline saved successfully
+2026-12-23 12:43:30,664 - INFO - FileWatch started
+2026-12-23 12:43:30,665 - ERROR - Configuration error: Unexpected UTF-8 BOM (decode using utf-8-sig): line 1 column 1 (char 0)
+2026-12-23 12:43:30,670 - INFO - Baseline saved successfully
+2026-12-23 12:45:04,070 - INFO - FileWatch started
+2026-12-23 12:45:04,071 - ERROR - Configuration error: Unexpected UTF-8 BOM (decode using utf-8-sig): line 1 column 1 (char 0)
+2026-12-23 12:45:04,072 - ERROR - Configuration error: Unexpected UTF-8 BOM (decode using utf-8-sig): line 1 column 1 (char 0)
+2026-12-23 12:45:04,075 - INFO - No changes detected
+2026-12-23 12:45:50,891 - INFO - FileWatch started
+2026-12-23 12:45:50,891 - ERROR - Configuration error: Unexpected UTF-8 BOM (decode using utf-8-sig): line 1 column 1 (char 0)
+2026-12-23 12:45:50,892 - ERROR - Configuration error: Unexpected UTF-8 BOM (decode using utf-8-sig): line 1 column 1 (char 0)
+2026-12-23 12:45:50,895 - WARNING - File modified: file2.txt
+2026-12-23 12:45:50,895 - WARNING - File modified: file6.txt
+2026-12-23 12:47:13,692 - INFO - FileWatch started
+2026-12-23 12:47:13,692 - ERROR - Configuration error: Unexpected UTF-8 BOM (decode using utf-8-sig): line 1 column 1 (char 0)
+2026-12-23 12:47:13,693 - INFO - Continuous monitoring started
+2026-12-23 12:47:13,694 - ERROR - Configuration error: Unexpected UTF-8 BOM (decode using utf-8-sig): line 1 column 1 (char 0)
+2026-12-23 12:47:13,697 - WARNING - File modified: file2.txt
+2026-12-23 12:47:13,697 - WARNING - File modified: file6.txt
+2026-12-23 12:47:18,699 - ERROR - Configuration error: Unexpected UTF-8 BOM (decode using utf-8-sig): line 1 column 1 (char 0)
+2026-12-23 12:47:23,710 - ERROR - Configuration error: Unexpected UTF-8 BOM (decode using utf-8-sig): line 1 column 1 (char 0)
+2026-12-23 12:47:28,715 - ERROR - Configuration error: Unexpected UTF-8 BOM (decode using utf-8-sig): line 1 column 1 (char 0)
+2026-12-23 12:47:33,727 - ERROR - Configuration error: Unexpected UTF-8 BOM (decode using utf-8-sig): line 1 column 1 (char 0)
+2026-12-23 12:47:38,735 - ERROR - Configuration error: Unexpected UTF-8 BOM (decode using utf-8-sig): line 1 column 1 (char 0)
+2026-12-23 12:47:43,742 - ERROR - Configuration error: Unexpected UTF-8 BOM (decode using utf-8-sig): line 1 column 1 (char 0)
+2026-12-23 12:47:48,753 - ERROR - Configuration error: Unexpected UTF-8 BOM (decode using utf-8-sig): line 1 column 1 (char 0)
+2026-12-23 12:47:53,760 - ERROR - Configuration error: Unexpected UTF-8 BOM (decode using utf-8-sig): line 1 column 1 (char 0)
+2026-12-23 12:47:58,773 - ERROR - Configuration error: Unexpected UTF-8 BOM (decode using utf-8-sig): line 1 column 1 (char 0)
+2026-12-23 12:48:03,781 - ERROR - Configuration error: Unexpected UTF-8 BOM (decode using utf-8-sig): line 1 column 1 (char 0)
+2026-12-23 12:48:08,788 - ERROR - Configuration error: Unexpected UTF-8 BOM (decode using utf-8-sig): line 1 column 1 (char 0)
+2026-12-23 12:48:13,795 - ERROR - Configuration error: Unexpected UTF-8 BOM (decode using utf-8-sig): line 1 column 1 (char 0)
+2026-12-23 12:48:17,045 - INFO - Continuous monitoring stopped
+2026-12-23 12:51:31,836 - INFO - FileWatch started
+2026-12-23 12:51:31,837 - ERROR - Configuration error: Unexpected UTF-8 BOM (decode using utf-8-sig): line 1 column 1 (char 0)
+2026-12-23 12:51:31,838 - INFO - Continuous monitoring started
+2026-12-23 12:51:31,838 - ERROR - Configuration error: Unexpected UTF-8 BOM (decode using utf-8-sig): line 1 column 1 (char 0)
+2026-12-23 12:51:31,841 - WARNING - File modified: file2.txt
+2026-12-23 12:51:31,841 - WARNING - File modified: file6.txt
+2026-12-23 12:51:36,844 - ERROR - Configuration error: Unexpected UTF-8 BOM (decode using utf-8-sig): line 1 column 1 (char 0)
+2026-12-23 12:51:41,856 - ERROR - Configuration error: Unexpected UTF-8 BOM (decode using utf-8-sig): line 1 column 1 (char 0)
+2026-12-23 12:51:46,863 - ERROR - Configuration error: Unexpected UTF-8 BOM (decode using utf-8-sig): line 1 column 1 (char 0)
+2026-12-23 12:51:51,873 - ERROR - Configuration error: Unexpected UTF-8 BOM (decode using utf-8-sig): line 1 column 1 (char 0)
+2026-12-23 12:51:56,884 - ERROR - Configuration error: Unexpected UTF-8 BOM (decode using utf-8-sig): line 1 column 1 (char 0)
+2026-12-23 12:52:01,890 - ERROR - Configuration error: Unexpected UTF-8 BOM (decode using utf-8-sig): line 1 column 1 (char 0)
+2026-12-23 12:52:06,899 - ERROR - Configuration error: Unexpected UTF-8 BOM (decode using utf-8-sig): line 1 column 1 (char 0)
+2026-12-23 12:52:11,907 - ERROR - Configuration error: Unexpected UTF-8 BOM (decode using utf-8-sig): line 1 column 1 (char 0)
+2026-12-23 12:52:16,920 - ERROR - Configuration error: Unexpected UTF-8 BOM (decode using utf-8-sig): line 1 column 1 (char 0)
+2026-12-23 12:52:20,202 - INFO - Continuous monitoring stopped
