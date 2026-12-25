@@ -164,6 +164,99 @@ python -m pytest -v
 
 The project includes seven automated tests covering hashing, snapshot creation, baseline storage, and file change detection.
 
+
+## Week 4 - Integrity Report and Dashboard
+
+### Overview
+
+Week 4 focuses on log analysis, integrity reporting, and data visualization.
+
+A Streamlit dashboard was developed to provide a visual overview of file integrity events detected by FileWatch.
+
+### New Features
+
+- Parsed filewatch.log to extract file integrity events.
+- Displayed the latest file changes.
+- Added event counters for added, modified, and deleted files.
+- Visualized event distribution and monitoring history.
+- Generated Markdown integrity reports.
+- Added a report download feature.
+
+### Dashboard
+
+The dashboard provides:
+- Total number of detected events.
+- Added, modified, and deleted file counters.
+- Event distribution visualization.
+- Timeline of file changes.
+- Recent file change history.
+
+### Screenshots
+
+#### Dashboard Overview
+
+![Dashboard Overview](Screenshots/week4_dashboard.png)
+
+#### File Change History
+
+![File Change History](Screenshots/week4_events.png)
+
+#### Integrity Report
+
+![Integrity Report](Screenshots/week4_report.png)
+
+### Installation and Usage
+
+Install the required dependencies:
+
+```bash
+python -m pip install -r requirements.txt
+```
+
+Launch the dashboard:
+
+```bash
+streamlit run dashboard.py
+```
+
+Generate an integrity report:
+
+```bash
+python report.py
+```
+
+The generated report is saved as `integrity_report.md`.
+
+### Security Limitations and Mitigations
+
+1. **Baseline file tampering**
+
+   The baseline is stored locally in JSON format. An attacker with sufficient access could modify both monitored files and the baseline.
+
+   Mitigation: Store baseline backups in a separate, access-controlled location and restrict write permissions.
+
+2. **Monitoring interruption**
+
+   FileWatch cannot detect changes that occur while the monitoring process is stopped.
+
+   Mitigation: Run the monitoring process continuously and perform integrity checks after restarting it.
+
+3. **Log file tampering**
+
+   An attacker with write access could modify or delete `filewatch.log`, affecting the accuracy of generated reports.
+
+   Mitigation: Restrict access to log files and consider storing copies on a separate, protected logging server.
+
+4. **Repeated modification events**
+
+   A single file may generate multiple modification events. These events are counted individually and are not automatically deduplicated.
+
+   Mitigation: Analyze event frequency and consider event aggregation for larger monitoring environments.
+
+### Ethical Considerations
+
+FileWatch should only be used to monitor files and directories that you own or are explicitly authorized to monitor.
+
 ## Choosing a Hashing Algorithm
 
 The default algorithm is SHA-256.
